@@ -11,6 +11,14 @@ RewriteRule ^(.*)$ https://www.momoves.com.au/$1 [L,R=301]
 RewriteCond %{THE_REQUEST} \s/([^.\s]+)\.html[\s?] [NC]
 RewriteRule ^ /%1 [L,R=301]
 RewriteRule ^index$ / [L,R=301]
+# old Builder-style short links -> new pages
+RewriteRule ^home/?$ / [L,R=301]
+RewriteRule ^(contact|contact-us)/?$ /contact-adelaide-removalists [L,R=301]
+RewriteRule ^(about|about-us)/?$ /about-mo-moves-adelaide-removalists [L,R=301]
+RewriteRule ^services/?$ /removalists-services-adelaide [L,R=301]
+RewriteRule ^(suburbs|service-areas|areas)/?$ /removalists-adelaide-suburbs [L,R=301]
+RewriteRule ^(junk-removal|rubbish-removal)/?$ /junk-removal-adelaide [L,R=301]
+RewriteRule ^(quote|get-a-quote|book)/?$ https://app.momoves.com.au/quote [L,R=302]
 # serve /page from page.html
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME}.html -f
